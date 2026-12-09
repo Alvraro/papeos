@@ -6,7 +6,7 @@ La aplicación consta de 3 módulos orquestados mediante Docker Compose:
 - frontend HTML y JavaScript
 
 # Base de datos
-Modelo relacional diseñado a mano e implementado mediante HeidiSQL. Se despliega con Docker y los datos persisten guardando el volumen de datos en el host.
+Modelo relacional diseñado a mano e implementado mediante HeidiSQL para MariaDB. Se despliega con Docker y los datos persisten guardando el volumen de datos en el host.
 
 # Backend
 API REST Java (21) realizada con Spring MVC sobre Spring Boot 4.0. Se despliega conjuntamente con la base de datos mediante Docker Compose. Accede a los datos mediante JPA. Usa Lombok y records para reducir código boilerplate. Se usa JUnit para los test de integración, para los cuales la BD se replica en memoria gracias a H2. 
